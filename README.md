@@ -1,2 +1,4 @@
 # whatif-site
-Website, terms and privacy for the What if you... story channel
+
+Website of the "What if you..." story channel: home page, terms of service and privacy policy.
+Served by GitHub Pages from `main`. Source lives in the production repo under `site/`.
